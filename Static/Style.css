@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10101b;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+header {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.logo {
+    font-size: 55px;
+    color: #b58aff;
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin: 12px 0;
+}
+
+header p, .panel p {
+    color: #aaa9bb;
+    line-height: 1.6;
+}
+
+.panel {
+    background: #1c1c2b;
+    padding: 25px;
+    border-radius: 17px;
+    margin-bottom: 22px;
+    border: 1px solid #33334a;
+}
+
+.panel h2 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 2px dashed #8e69d9;
+    border-radius: 13px;
+    padding: 30px 12px;
+    margin-top: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.upload input {
+    max-width: 100%;
+    margin-top: 10px;
+}
+
+.music-icon {
+    font-size: 35px;
+    color: #bd99ff;
+}
+
+.upload span:last-child {
+    color: #aaa9bb;
+    font-size: 13px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 240px;
+    margin-top: 18px;
+    padding: 17px;
+    border-radius: 12px;
+    border: 1px solid #41415a;
+    background: #11111d;
+    color: white;
+    font-size: 16px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+button {
+    width: 100%;
+    padding: 19px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #8655d8, #bd69d9);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    opacity: 0.8;
+}
+
+.message {
+    margin-top: 22px;
+    background: #28213d;
+    border: 1px solid #8965c8;
+    padding: 18px;
+    border-radius: 12px;
+    line-height: 1.6;
+}
+
+.result {
+    margin-top: 22px;
+}
+
+audio {
+    width: 100%;
+    margin: 20px 0;
+}
+
+footer {
+    text-align: center;
+    color: #77768a;
+    font-size: 12px;
+    padding: 30px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .panel {
+        padding: 19px;
+    }
+}
