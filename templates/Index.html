@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Song Maker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="logo">♫</div>
+        <h1>AI SONG MAKER</h1>
+        <p>La tua musica, le tue parole, la tua creatività.</p>
+    </header>
+
+    <main>
+        <form method="POST" enctype="multipart/form-data">
+
+            <section class="panel">
+                <h2>01 · La tua base musicale</h2>
+                <p>Carica una canzone in formato MP3.</p>
+
+                <label for="audio" class="upload">
+                    <span class="music-icon">♫</span>
+                    <strong>Seleziona la tua canzone</strong>
+                    <span>Formato MP3 · Massimo 30 MB</span>
+                    <input type="file" id="audio" name="audio"
+                           accept=".mp3,audio/mpeg" required>
+                </label>
+            </section>
+
+            <section class="panel">
+                <h2>02 · Il tuo testo</h2>
+                <p>Scrivi le parole che vuoi far cantare.</p>
+
+                <textarea
+                    name="lyrics"
+                    placeholder="Inserisci qui il tuo testo...
+
+[Strofa 1]
+
+[Pre-ritornello]
+
+[Ritornello]
+
+[Strofa 2]"
+                    required>{{ lyrics }}</textarea>
+            </section>
+
+            <button type="submit">♫ CREA LA MIA CANZONE</button>
+
+        </form>
+
+        {% if message %}
+        <div class="message">{{ message }}</div>
+        {% endif %}
+
+        {% if audio_url %}
+        <section class="panel result">
+            <h2>La tua base caricata</h2>
+            <audio controls src="{{ audio_url }}"></audio>
+            <p>Questa è la base originale caricata. La nuova voce cantata sarà disponibile quando collegheremo il motore AI.</p>
+        </section>
+        {% endif %}
+
+    </main>
+
+    <footer>
+        AI SONG MAKER · MUSIC STUDIO
+    </footer>
+
+</div>
+
+</body>
+</html>
